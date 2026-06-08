@@ -1,0 +1,591 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "1260cdde-44a0-4008-8265-3d76598df8c5")
+	(paper "A3")
+	(title_block
+		(title "Root")
+		(date "2026-06-07")
+		(rev "1.0.0")
+		(company "TTLab")
+		(comment 1 "Author: mtnguyen")
+	)
+	(lib_symbols)
+	(wire
+		(pts
+			(xy 215.9 187.96) (xy 228.6 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "084196e2-2f41-4e62-811c-94ab5bcbf07e")
+	)
+	(wire
+		(pts
+			(xy 215.9 160.02) (xy 228.6 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a216135-e219-496a-a9ca-a3a16cf86808")
+	)
+	(wire
+		(pts
+			(xy 215.9 162.56) (xy 228.6 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "38615a83-d6c2-48d0-ab1b-6570c46eaa8a")
+	)
+	(wire
+		(pts
+			(xy 215.9 185.42) (xy 228.6 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "415c4f66-d59b-4cb8-af3a-bac99a6de426")
+	)
+	(wire
+		(pts
+			(xy 215.9 157.48) (xy 228.6 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "722594cf-7b0f-472e-aebf-d8df8672a24e")
+	)
+	(wire
+		(pts
+			(xy 215.9 107.95) (xy 228.6 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77eecfbb-4df9-4baf-aaac-f1abad690da8")
+	)
+	(wire
+		(pts
+			(xy 215.9 182.88) (xy 228.6 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "800a49a6-c8ea-465d-b4e9-5c5009fcffaa")
+	)
+	(wire
+		(pts
+			(xy 152.4 100.33) (xy 165.1 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "836093cc-7b71-423d-a84f-27235fe210b0")
+	)
+	(wire
+		(pts
+			(xy 152.4 102.87) (xy 165.1 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99af44b2-840c-40ab-95cb-0e85e56b4391")
+	)
+	(wire
+		(pts
+			(xy 215.9 154.94) (xy 228.6 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d621a3ec-19bb-4852-b071-fff3c59c0fe8")
+	)
+	(wire
+		(pts
+			(xy 215.9 180.34) (xy 228.6 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d78029ff-b280-4661-b193-95f0adfa5f22")
+	)
+	(wire
+		(pts
+			(xy 215.9 105.41) (xy 228.6 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d7964d9d-3f1d-41fa-9840-01b7ae501b4b")
+	)
+	(sheet
+		(at 228.6 152.4)
+		(size 50.8 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "0709b8f4-521e-4701-817b-5aa09bbc6f29")
+		(property "Sheetname" "Button"
+			(at 228.6 151.6884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "button.kicad_sch"
+			(at 228.6 165.6846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "BTN_BACK" input
+			(at 228.6 162.56 180)
+			(uuid "f25fcdad-3c8a-4d0b-b4d9-49ed0594bc6e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BTN_DOWN" input
+			(at 228.6 157.48 180)
+			(uuid "fae31fdd-ad87-47ad-8b99-44484edfc29b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BTN_SELECT" input
+			(at 228.6 160.02 180)
+			(uuid "d3c9ce1c-2850-4f92-9c41-24f8f3f71fe6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BTN_UP" input
+			(at 228.6 154.94 180)
+			(uuid "aa2ff15f-4d33-44ab-8472-bc849cf99a5d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "RPi-HAT-TT01"
+				(path "/1260cdde-44a0-4008-8265-3d76598df8c5"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 228.6 177.8)
+		(size 50.8 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "3e174fe0-0aa6-48e9-8bbe-702a594fa59e")
+		(property "Sheetname" "LED"
+			(at 228.6 177.0884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "led.kicad_sch"
+			(at 228.6 191.0846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "LED_1_CTRL" input
+			(at 228.6 180.34 180)
+			(uuid "3f70df3a-d109-41e5-b17c-ef09ec111d99")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LED_2_CTRL" input
+			(at 228.6 182.88 180)
+			(uuid "ad012643-0d66-4ee0-b19e-50234c833fec")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LED_3_CTRL" input
+			(at 228.6 185.42 180)
+			(uuid "a936d5cd-0afd-4a9b-9dc7-4f2fd6e339d2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LED_RGB_CTRL" input
+			(at 228.6 187.96 180)
+			(uuid "f467d87b-d50d-46df-ac27-4ead4754293b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "RPi-HAT-TT01"
+				(path "/1260cdde-44a0-4008-8265-3d76598df8c5"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 165.1 88.9)
+		(size 50.8 101.6)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "7ca8b08a-25e0-4a14-96a1-72a8c5a7fce0")
+		(property "Sheetname" "RPi Header"
+			(at 165.1 88.1884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "rpi_header.kicad_sch"
+			(at 165.1 191.0846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "LCD_SDA" input
+			(at 215.9 105.41 0)
+			(uuid "64aee6a3-be26-4be1-a07a-a2906d9371d6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LCD_SCL" input
+			(at 215.9 107.95 0)
+			(uuid "ae330f32-a5ea-4d2b-a0c3-7e41b4e3bea7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "BTN_BACK" input
+			(at 215.9 162.56 0)
+			(uuid "e340b7ce-3301-4593-98ec-ca26ed273ed6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "BTN_DOWN" input
+			(at 215.9 157.48 0)
+			(uuid "c939f9eb-7671-49a0-85e9-2bd66183143a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "BTN_SELECT" input
+			(at 215.9 160.02 0)
+			(uuid "9f2ca69a-329b-4a43-9c12-be04709248c3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "BTN_UP" input
+			(at 215.9 154.94 0)
+			(uuid "8742f34d-5c49-4961-8dc9-9df2dfc570b1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CONSOLE_RX" input
+			(at 165.1 102.87 180)
+			(uuid "64a5e8e8-371e-400f-bfc8-5a15d93715cc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CONSOLE_TX" input
+			(at 165.1 100.33 180)
+			(uuid "a2ae95e1-2021-48b0-a2dc-0d01e583d332")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LED_1_CTRL" input
+			(at 215.9 180.34 0)
+			(uuid "d7537718-a69f-4ed0-ad19-30a1959f980f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LED_2_CTRL" input
+			(at 215.9 182.88 0)
+			(uuid "f7b3bf10-97a3-4576-90ff-52bc256a0850")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LED_3_CTRL" input
+			(at 215.9 185.42 0)
+			(uuid "007a4d69-8608-42c2-abc5-4e3d295214c0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LED_RGB_CTRL" input
+			(at 215.9 187.96 0)
+			(uuid "d9bfd8d8-37f8-469e-ac45-ed27eeb3c196")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "RPi-HAT-TT01"
+				(path "/1260cdde-44a0-4008-8265-3d76598df8c5"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 101.6 88.9)
+		(size 50.8 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "a025c9be-80e6-4da3-8c99-e009842e347e")
+		(property "Sheetname" "Serial Console"
+			(at 101.6 88.1884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "serial_console.kicad_sch"
+			(at 101.6 114.8846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "CH340_RX" input
+			(at 152.4 100.33 0)
+			(uuid "9cc01f12-a6c2-4122-a3e8-62141fad4a3f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CH340_TX" input
+			(at 152.4 102.87 0)
+			(uuid "5fb9fc1f-0fff-4cd4-acc4-ee67ec2597da")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "RPi-HAT-TT01"
+				(path "/1260cdde-44a0-4008-8265-3d76598df8c5"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 228.6 88.9)
+		(size 50.8 38.1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "d720e1c5-2e3e-4eab-bf5f-32f71e65927b")
+		(property "Sheetname" "LCD"
+			(at 228.6 88.1884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "lcd.kicad_sch"
+			(at 228.6 127.5846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "LCD_SDA" input
+			(at 228.6 105.41 180)
+			(uuid "35b8206c-a32f-4016-b7ad-4c153442ed9d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LCD_SCL" input
+			(at 228.6 107.95 180)
+			(uuid "beaf116b-9344-4653-8a9a-ff41b11d4322")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "RPi-HAT-TT01"
+				(path "/1260cdde-44a0-4008-8265-3d76598df8c5"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,9 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Connectors_USB")(type "KiCad")(uri "${KIPRJMOD}/libs/jlc_lib/symbols/Connectors_USB.kicad_sym")(options "")(descr ""))
+  (lib (name "CustomEthernetConnector")(type "KiCad")(uri "${KIPRJMOD}/libs/jlc_lib/symbols/CustomEthernetConnector.kicad_sym")(options "")(descr ""))
+  (lib (name "CustomMCU")(type "KiCad")(uri "${KIPRJMOD}/libs/jlc_lib/symbols/CustomMCU.kicad_sym")(options "")(descr ""))
+  (lib (name "CustomTerminalBlock")(type "KiCad")(uri "${KIPRJMOD}/libs/jlc_lib/symbols/CustomTerminalBlock.kicad_sym")(options "")(descr ""))
+  (lib (name "CustomUncategorized")(type "KiCad")(uri "${KIPRJMOD}/libs/jlc_lib/symbols/CustomUncategorized.kicad_sym")(options "")(descr ""))
+  (lib (name "MT-0-103-F001-T000-RS")(type "KiCad")(uri "${KIPRJMOD}/libs/jlc_lib/symbols/MT-0-103-F001-T000-RS.kicad_sym")(options "")(descr ""))
+)

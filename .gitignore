@@ -1,0 +1,30 @@
+# ==========================================
+# KiCad Auto-Generated Backups & Caches
+# ==========================================
+# Ignore the internal auto-backup directories created by KiCad
+**/*-backups/
+fp-info-cache
+
+# ==========================================
+# KiCad Personal/Local Workbench Settings
+# ==========================================
+# Contains local settings like window positions and active layers (do not share)
+*.kicad_prl
+
+# ==========================================
+# KiCad Temporary / Lock Files
+# ==========================================
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*~
+_autosave-*
+*.lock
+
+# ==========================================
+# Fabrication Outputs (Optional but Recommended)
+# ==========================================
+# Keeps your repository clean from manufacturing zips, gerbers, and drill files.
+# If you explicitly want to track release zips under docs/, keep this line.
+# Otherwise, un-comment the next line to ignore all zip outputs:
+# *.zip
